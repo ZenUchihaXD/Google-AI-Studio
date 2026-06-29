@@ -1,0 +1,6 @@
+{
+  "name": "Google AI Studio",
+  "description": "A feature-rich premium Android client and replica for Google AI Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
